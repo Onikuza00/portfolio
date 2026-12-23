@@ -14,14 +14,22 @@
     "usesVoraCms": null,
     "featured": true,
     "tags": [
-      "Symfony",
+      "Symfony 7.4",
       "MariaDB",
       "Stripe Connect",
       "Tailwind CSS 4",
       "GSAP",
       "Lenis",
       "Stripe Platform",
-      "CSS"
+      "CSS",
+      "PHP",
+      "Doctrine",
+      "Twig",
+      "Stimulus",
+      "Symfony Messenger",
+      "JWT",
+      "SweetAlert2",
+      "Dompdf"
     ],
     "summary": "Plataforma para publicar eventos, inscribirse y pagar la reserva.",
     "description": "Vora Events es una plataforma SaaS donde las empresas publican sus eventos y los asistentes se apuntan, pagan y reservan su plaza. Está pensada para negocios como Aula Gastronómica, donde un taller culinario publica sus actividades y la gente se inscribe y paga. Los organizadores pagan a VoraData una suscripción mensual o anual. Los pagos se hacen con Stripe Connect. Desarrollada con Symfony y MariaDB, en catalán, castellano e inglés, con metodología SDD.",
@@ -48,7 +56,9 @@
       "HTML",
       "Tailwind CSS",
       "GSAP",
-      "PHP"
+      "PHP",
+      "JS",
+      "reCAPTCHA"
     ],
     "summary": "Web de producto de bombones y regalos.",
     "description": "Web de producto de Bons (bombones y regalos) en catalán, español, inglés y francés, con el blog integrado con Vora CMS."
@@ -69,7 +79,10 @@
     "tags": [
       "HTML",
       "Tailwind CSS",
-      "GSAP"
+      "GSAP",
+      "JS",
+      "PHP",
+      "reCAPTCHA"
     ],
     "summary": "Web corporativa de una consultoría de empresa.",
     "description": "Web corporativa de ERD, consultoría de empresa con más de 20 años de oficio que trabaja en ocho ámbitos de servicio, de la logística a las finanzas."
@@ -93,7 +106,9 @@
       "JS",
       "GSAP",
       "PHP",
-      "SQLite"
+      "SQLite",
+      "PHPMailer",
+      "reCAPTCHA"
     ],
     "summary": "Web corporativa de una plataforma de gestión tributaria para administraciones locales.",
     "description": "Web corporativa de ViCity, plataforma de gestión tributaria y recaudación para administraciones locales. Presenta la plataforma, publica un blog y recibe solicitudes de contacto."
@@ -111,11 +126,15 @@
     "usesVoraCms": null,
     "tags": [
       "Bootstrap",
-      "Symfony",
+      "Symfony 7.2",
       "JWT",
       "SDD",
       "GSAP",
-      "MySQL"
+      "MySQL",
+      "PHP",
+      "Doctrine",
+      "Twig",
+      "SweetAlert2"
     ],
     "summary": "Headless CMS custom para gestión dinámica de secciones y contenido.",
     "description": "Headless CMS desarrollado bajo la metodología SDD (Spec-Driven Development) con Symfony y Twig Components. Diseñado para que los clientes gestionen de forma autónoma las secciones y contenidos de sus webs sin tocar código. Cuenta con una API segura protegida mediante autenticación por tokens (JWT) para cada endpoint, interfaz adaptativa con Bootstrap y animaciones dinámicas.",
@@ -142,7 +161,10 @@
       "CSS",
       "JS",
       "GSAP",
-      "SDD"
+      "SDD",
+      "PHP",
+      "PHPMailer",
+      "reCAPTCHA"
     ],
     "summary": "Web institucional interactiva para escuela de cocina con catálogo de cursos.",
     "description": "Landing page interactiva e inmersiva conectada a un Headless CMS para la gestión e inscripción a cursos y talleres culinarios. Ofrece una navegación fluida con animaciones avanzadas en GSAP y efectos modernos de CSS."
@@ -247,7 +269,10 @@
       "CSS",
       "JS",
       "GSAP",
-      "Lenis"
+      "Lenis",
+      "PHP",
+      "PHPMailer",
+      "reCAPTCHA"
     ],
     "summary": "Landing page interactiva para tienda de caramelos.",
     "description": "Landing page interactiva para una tienda de caramelos del grupo Comercial Ros. Desarrollada con HTML, CSS y JavaScript, cuenta con múltiples animaciones en GSAP, efectos avanzados como clip-paths, soporte multi-idioma y enlace directo a la tienda en Odoo para la adquisición de productos."
@@ -310,7 +335,13 @@
       "AI",
       "JWT",
       "IMDb API",
-      "MySQL"
+      "MySQL",
+      "Doctrine",
+      "Pinia",
+      "Axios",
+      "Vite",
+      "Lenis",
+      "SweetAlert2"
     ],
     "summary": "Red social de cine con recomendador de IA, dashboard y CMS.",
     "description": "Proyecto final de ciclo (DAW) calificado con un 9.5. Es una red social y plataforma interactiva sobre cine que integra un recomendador de películas basado en Inteligencia Artificial (Groq/Llama), un completo panel de administración (CMS) y visualización de datos. El frontend está desarrollado con Vue y animado con GSAP (usando carruseles Swiper y modales SweetAlert), mientras que el backend está construido con Symfony con múltiples capas de seguridad, CORS y autenticación JWT. El backend es una API REST en Symfony, con Groq como inteligencia artificial y conexión a la API de IMDb mediante API key."
@@ -329,7 +360,9 @@
     "tags": [
       "HTML",
       "CSS",
-      "JS"
+      "JS",
+      "Swiper",
+      "SweetAlert2"
     ],
     "summary": "Landing page interactiva para tienda de frutas y verduras con sistema de login.",
     "description": "Proyecto académico de primer año. Consiste en una landing page para una tienda local de frutas y verduras inspirada en Casa Nostra. Desarrollada con HTML, CSS y JavaScript vanilla, incluye un simulador de autenticación de usuario (login) y validación de formularios gestionado íntegramente desde el lado del cliente con JavaScript."
