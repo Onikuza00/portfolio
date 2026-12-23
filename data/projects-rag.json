@@ -92,7 +92,10 @@
       "reCAPTCHA"
     ],
     "summary": "Web corporativa de una consultoría de empresa.",
-    "description": "Web corporativa de ERD, consultoría de empresa con más de 20 años de oficio que trabaja en ocho ámbitos de servicio, de la logística a las finanzas."
+    "description": "Web corporativa de ERD, consultoría de empresa con más de 20 años de oficio que trabaja en ocho ámbitos de servicio, de la logística a las finanzas.",
+    "challenges": [
+      "Sin grandes retos: despliegue manual por FTP, integración con Vora CMS y algunos cambios en las animaciones."
+    ]
   },
   {
     "id": "vicity",
