@@ -15,5 +15,10 @@
     "Profundizar en GSAP, Symfony y Tailwind.",
     "Nuevas técnicas y modelos, incluida la experimentación con modelos de IA en local, que ya he empezado.",
     "Usar grep como herramienta del agente para tareas rápidas que gasten pocos tokens, como revisar comentarios."
+  ],
+  "verification": [
+    "Compruebo que pasan todos los tests.",
+    "Reviso el flujo del código y lo entiendo de principio a fin.",
+    "Si tengo una duda, no avanzo hasta resolverla."
   ]
 }
