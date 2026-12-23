@@ -268,7 +268,10 @@
       "reCAPTCHA"
     ],
     "summary": "Web corporativa e interactiva para el estudio creativo Vora Studio.",
-    "description": "Sitio web oficial del estudio creativo Vora Studio, diseñado con un enfoque altamente visual e interactivo. Desarrollado íntegramente con HTML, CSS y JavaScript, destaca por el uso intensivo de GSAP para implementar animaciones complejas, scroll horizontal, efectos parallax, recortes geométricos mediante clip-paths y diversos trucos visuales avanzados. Vora Studio se dedica sobre todo al diseño gráfico y al marketing; VoraData es su rama de programación, donde trabaja Pau."
+    "description": "Sitio web oficial del estudio creativo Vora Studio, diseñado con un enfoque altamente visual e interactivo. Desarrollado íntegramente con HTML, CSS y JavaScript, destaca por el uso intensivo de GSAP para implementar animaciones complejas, scroll horizontal, efectos parallax, recortes geométricos mediante clip-paths y diversos trucos visuales avanzados. Vora Studio se dedica sobre todo al diseño gráfico y al marketing; VoraData es su rama de programación, donde trabaja Pau.",
+    "challenges": [
+      "Tras varias versiones, construir la web final totalmente desde cero con CSS, JavaScript y PHP, sin frameworks."
+    ]
   },
   {
     "id": "comercial-ros",
