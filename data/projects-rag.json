@@ -265,13 +265,19 @@
       "GSAP",
       "PHP",
       "Lenis",
-      "reCAPTCHA"
+      "reCAPTCHA",
+      "Vora CMS",
+      "ScrollTrigger",
+      "SplitText"
     ],
     "summary": "Web corporativa e interactiva para el estudio creativo Vora Studio.",
     "description": "Sitio web oficial del estudio creativo Vora Studio, diseñado con un enfoque altamente visual e interactivo. Desarrollado íntegramente con HTML, CSS y JavaScript, destaca por el uso intensivo de GSAP para implementar animaciones complejas, scroll horizontal, efectos parallax, recortes geométricos mediante clip-paths y diversos trucos visuales avanzados. Vora Studio se dedica sobre todo al diseño gráfico y al marketing; VoraData es su rama de programación, donde trabaja Pau.",
     "challenges": [
-      "Tras varias versiones, construir la web final totalmente desde cero con CSS, JavaScript y PHP, sin frameworks."
-    ]
+      "Tras varias versiones, construir la web final totalmente desde cero con CSS, JavaScript y PHP, sin frameworks.",
+      "Doble integración con Vora CMS (servicios y proyectos) con secciones personalizadas.",
+      "Primera vez implementando efectos complejos con GSAP: ampliación de imágenes y secciones al hacer scroll con ScrollTrigger, cambios de color de fondo y animaciones de texto con SplitText."
+    ],
+    "pendingWork": "Pendiente de una revisión."
   },
   {
     "id": "comercial-ros",
