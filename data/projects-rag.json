@@ -146,6 +146,9 @@
       "eventos",
       "blog",
       "catálogo de productos"
+    ],
+    "challenges": [
+      "La conexión de servidor a servidor entre las webs y el CMS, autenticada con JSON Web Token."
     ]
   },
   {
