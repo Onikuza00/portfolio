@@ -61,10 +61,14 @@
       "GSAP",
       "PHP",
       "JS",
-      "reCAPTCHA"
+      "reCAPTCHA",
+      "GitHub Actions"
     ],
     "summary": "Web de producto de bombones y regalos.",
-    "description": "Web de producto de Bons (bombones y regalos) en catalán, español, inglés y francés, con el blog integrado con Vora CMS."
+    "description": "Web de producto de Bons (bombones y regalos) en catalán, español, inglés y francés, con el blog integrado con Vora CMS.",
+    "challenges": [
+      "Sin grandes retos: la integración con Vora CMS, que ya estaba controlada, y el despliegue con GitHub Actions."
+    ]
   },
   {
     "id": "erd",
