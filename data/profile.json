@@ -72,6 +72,11 @@
     }
   ],
   "jobSought": {
-    "position": "Desarrollador full stack"
+    "position": "Desarrollador full stack",
+    "workMode": "Indiferente: remoto, presencial o híbrido.",
+    "location": [
+      "Girona",
+      "Barcelona"
+    ]
   }
 }
