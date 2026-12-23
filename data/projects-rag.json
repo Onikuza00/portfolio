@@ -192,6 +192,32 @@
     ]
   },
   {
+    "id": "codelearn",
+    "name": "CodeLearn",
+    "url": "https://onikuza00.github.io/codeLearn/",
+    "date": "2026-06",
+    "type": "propio",
+    "role": [
+      "desarrollo en solitario"
+    ],
+    "tags": [
+      "MkDocs Material",
+      "HTML",
+      "CSS",
+      "JavaScript",
+      "PHP",
+      "Symfony",
+      "Tailwind",
+      "GSAP",
+      "Docker",
+      "Aprendizaje"
+    ],
+    "summary": "Cuaderno de aprendizaje que se escribe mientras se aprende: teoría, ejercicios y registro de errores.",
+    "description": "Proyecto personal que construyo en mis ratos libres para profundizar y consolidar mis conocimientos, en el camino de junior a desarrollador full stack. Reúne teoría, ejercicios y un registro diario de errores, publicado como documentación web.",
+    "developmentPeriod": "En marcha desde junio de 2026, según el historial del repositorio.",
+    "repository": "https://github.com/Onikuza00/codeLearn"
+  },
+  {
     "id": "victoriaTaylor",
     "name": "Victoria Taylor",
     "url": "https://victoriataylor.art",
