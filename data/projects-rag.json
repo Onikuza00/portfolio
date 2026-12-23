@@ -19,7 +19,9 @@
       "Stripe Connect",
       "Tailwind CSS",
       "GSAP",
-      "Lenis"
+      "Lenis",
+      "Stripe Platform",
+      "CSS"
     ],
     "summary": "Plataforma para publicar eventos, inscribirse y pagar la reserva.",
     "description": "Vora Events es una plataforma SaaS donde las empresas publican sus eventos y los asistentes se apuntan, pagan y reservan su plaza. Está pensada para negocios como Aula Gastronómica, donde un taller culinario publica sus actividades y la gente se inscribe y paga. Los organizadores pagan a VoraData una suscripción mensual o anual. Los pagos se hacen con Stripe Connect. Desarrollada con Symfony y MariaDB, en catalán, castellano e inglés, con metodología SDD.",
