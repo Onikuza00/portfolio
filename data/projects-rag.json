@@ -351,10 +351,14 @@
     "tags": [
       "WordPress",
       "Elementor",
-      "CSS"
+      "CSS",
+      "Multiidioma"
     ],
     "summary": "Landing page para parking de caravanas desarrollada en WordPress.",
-    "description": "Landing page para una empresa de parking de caravanas. Desarrollada íntegramente con WordPress y Elementor, aplicando maquetación visual y personalizaciones de CSS a medida en la hoja de estilos base para adaptar el diseño de los plugins a la identidad de la marca. Uno de mis primeros proyectos profesionales."
+    "description": "Landing page para una empresa de parking de caravanas. Desarrollada íntegramente con WordPress y Elementor, aplicando maquetación visual y personalizaciones de CSS a medida en la hoja de estilos base para adaptar el diseño de los plugins a la identidad de la marca. Uno de mis primeros proyectos profesionales.",
+    "challenges": [
+      "Implementar el diseño en WordPress con muy poca experiencia previa (era la segunda vez), con scripts incrustados, plugins y gestión de idiomas."
+    ]
   },
   {
     "id": "aurexinmobles",
