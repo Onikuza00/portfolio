@@ -296,10 +296,18 @@
       "HTML",
       "CSS",
       "QWEB",
-      "PostgreSQL"
+      "PostgreSQL",
+      "Odoo 18",
+      "B2B",
+      "B2C"
     ],
     "summary": "E-commerce B2B/B2C integrado con ERP Odoo.",
-    "description": "Plataforma de comercio electrónico B2B y B2C totalmente integrada con el ERP Odoo. Permite la gestión centralizada de catálogos y tarifas personalizadas según el tipo de cliente, control de accesos con múltiples niveles de seguridad, plataformas de pago restringidas y sincronización de stock y facturación en tiempo real."
+    "description": "Plataforma de comercio electrónico B2B y B2C totalmente integrada con el ERP Odoo. Permite la gestión centralizada de catálogos y tarifas personalizadas según el tipo de cliente, control de accesos con múltiples niveles de seguridad, plataformas de pago restringidas y sincronización de stock y facturación en tiempo real.",
+    "challenges": [
+      "Empezar a construir sobre una plantilla de Odoo 18, gestionando restricciones en el backend de la plataforma.",
+      "Gestionar permisos, roles y usuarios B2B y B2C.",
+      "Precios personalizados por cliente y secciones según el tipo de catálogo."
+    ]
   },
   {
     "id": "raymel",
