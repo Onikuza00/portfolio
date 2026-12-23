@@ -209,10 +209,14 @@
       "GSAP",
       "SDD",
       "PHP",
-      "Swiper"
+      "Swiper",
+      "Vora CMS"
     ],
     "summary": "Landing page para taller de artistas con integración dinámica de contenidos.",
-    "description": "Landing page elegante diseñada para un taller de artistas, conectada directamente al Headless CMS a través de API REST. Permite la gestión dinámica del portfolio y contenidos del taller, con animaciones sutiles utilizando GSAP y un formulario de contacto funcional."
+    "description": "Landing page elegante diseñada para un taller de artistas, conectada directamente al Headless CMS a través de API REST. Permite la gestión dinámica del portfolio y contenidos del taller, con animaciones sutiles utilizando GSAP y un formulario de contacto funcional.",
+    "challenges": [
+      "Integrar desde cero Vora CMS: noticias, eventos y una sección personalizada para presentar a cada artista, con animaciones GSAP hechas desde cero y conectadas al contenido del CMS."
+    ]
   },
   {
     "id": "palmitoHouse",
