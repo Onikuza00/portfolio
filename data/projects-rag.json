@@ -237,10 +237,15 @@
       "SDD",
       "PHP",
       "Lenis",
-      "reCAPTCHA"
+      "reCAPTCHA",
+      "CSS Grid"
     ],
     "summary": "Landing page interactiva para alquiler vacacional en les Preses, Girona.",
-    "description": "Landing page para promocionar una propiedad de alquiler turístico en les Preses, Girona. Cuenta con galerías inmersivas animadas con GSAP y un formulario interactivo de contacto y reservas."
+    "description": "Landing page para promocionar una propiedad de alquiler turístico en les Preses, Girona. Cuenta con galerías inmersivas animadas con GSAP y un formulario interactivo de contacto y reservas.",
+    "challenges": [
+      "Diseño: romper con el estilo de las webs anteriores, partiendo de una plantilla base propuesta con Claude y construyéndolo todo desde cero, con grids propios en CSS.",
+      "Crear por primera vez una animación de entrada en la que varios bloques se mueven hasta revelar una imagen o un texto, además de animaciones de entrada y salida, microanimaciones y transiciones con GSAP."
+    ]
   },
   {
     "id": "voraStudio",
