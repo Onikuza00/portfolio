@@ -81,7 +81,7 @@
       "mejoras",
       "integración con Vora CMS"
     ],
-    "design": "hecho por la diseñadora",
+    "design": "hecho por la diseñadora, entregado con un boceto en HTML",
     "usesVoraCms": true,
     "tags": [
       "HTML",
@@ -95,7 +95,8 @@
     "description": "Web corporativa de ERD, consultoría de empresa con más de 20 años de oficio que trabaja en ocho ámbitos de servicio, de la logística a las finanzas.",
     "challenges": [
       "Sin grandes retos: despliegue manual por FTP, integración con Vora CMS y algunos cambios en las animaciones."
-    ]
+    ],
+    "integrationTime": "La integración de Vora CMS llevó un día y medio."
   },
   {
     "id": "vicity",
