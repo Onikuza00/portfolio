@@ -36,7 +36,10 @@
     "methodology": "Flujo agéntico con Human in the Loop (HITL) y SDD: Pau definió las especificaciones y restricciones, y revisó, modificó y comprendió cada iteración. Todas las fases están documentadas a partir de una plantilla base que se fue completando mediante preguntas al agente.",
     "developmentPeriod": "noviembre y diciembre de 2026",
     "businessModel": "Suscripción mensual o anual que pagan los organizadores.",
-    "howItWorks": "El organizador conecta su cuenta de Stripe desde la aplicación y publica sus eventos con sus precios. Los asistentes se apuntan y pagan con tarjeta a través de Stripe, y el dinero llega al organizador. Aparte, VoraData le cobra su suscripción."
+    "howItWorks": "El organizador conecta su cuenta de Stripe desde la aplicación y publica sus eventos con sus precios. Los asistentes se apuntan y pagan con tarjeta a través de Stripe, y el dinero llega al organizador. Aparte, VoraData le cobra su suscripción.",
+    "challenges": [
+      "Implementar el sistema de pagos con Stripe: era la primera vez que Pau integraba Stripe, y el resultado fue bueno."
+    ]
   },
   {
     "id": "bons",
