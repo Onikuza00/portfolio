@@ -58,5 +58,17 @@
       "language": "Italiano",
       "level": "aprendiendo"
     }
+  ],
+  "certifications": [
+    {
+      "title": "Building with the Claude API",
+      "issuer": "Anthropic",
+      "year": "2026"
+    },
+    {
+      "title": "Claude Code in Action",
+      "issuer": "Anthropic",
+      "year": "2026"
+    }
   ]
 }
