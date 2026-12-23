@@ -209,26 +209,24 @@
       "Symfony",
       "Tailwind",
       "GSAP",
-      "Docker",
       "Aprendizaje",
       "React",
-      "Python"
+      "HTTP"
     ],
     "summary": "Cuaderno de aprendizaje que se escribe mientras se aprende: teoría, ejercicios y registro de errores.",
     "description": "Proyecto personal que construyo en mis ratos libres: una biblioteca de teoría, ejercicios y repaso que se escribe mientras estudio, publicada con MkDocs Material. Un agente de IA repasa conmigo los fallos más recurrentes para consolidar conceptos. Con CodeLearn he aprendido Tailwind y Symfony, y ahora estoy empezando React.",
     "developmentPeriod": "En marcha desde junio de 2026, según el historial del repositorio.",
     "repository": "https://github.com/Onikuza00/codeLearn",
     "contentAreas": [
-      "Web (HTTP, CORS, seguridad)",
-      "CSS",
-      "Tailwind",
       "JavaScript",
-      "PHP y backend",
+      "CSS",
       "Symfony",
-      "DevOps (Docker, Linux)",
+      "HTTP",
+      "Tailwind",
+      "PHP y backend",
       "IA",
-      "React",
-      "Python",
+      "React (inicio)",
+      "Docker (introducción)",
       "GSAP"
     ],
     "size": "Más de 500 páginas de documentación en el repositorio.",
@@ -237,7 +235,9 @@
       "Los fallos se guardan y se repasan según cuánto se repiten.",
       "La IA sirve para explicar, corregir y documentar, nunca para resolver los ejercicios."
     ],
-    "methodology": "Conceptos antes que código, base sólida y vanilla por defecto. El agente trabaja con reglas fijas, hooks de sesión, memoria persistente y cambios documentados con OpenSpec."
+    "methodology": "Conceptos antes que código, base sólida y vanilla por defecto. El agente trabaja con reglas fijas, hooks de sesión, memoria persistente y cambios documentados con OpenSpec.",
+    "mainFocus": "JavaScript es lo que más he trabajado, junto con HTTP, CSS y Symfony.",
+    "studyLevel": "React lo he empezado muy superficialmente y Docker apenas lo he visto. Hay documentación de Python, pero todavía no lo he trabajado."
   },
   {
     "id": "victoriaTaylor",
