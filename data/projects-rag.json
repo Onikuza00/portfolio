@@ -3,7 +3,7 @@
     "id": "vora-events",
     "name": "Vora Events",
     "url": "https://events.voradata.cat/",
-    "date": null,
+    "date": "2026-12",
     "type": "propio",
     "role": [
       "desarrollo completo con agente de IA",
@@ -23,7 +23,8 @@
     ],
     "summary": "SaaS de gestión de eventos con venta de inscripciones.",
     "description": "SaaS de gestión de eventos en el que los organizadores venden inscripciones con Stripe Connect. Desarrollado con Symfony y MariaDB, en catalán, castellano e inglés, con metodología SDD.",
-    "methodology": "Flujo agéntico con Human in the Loop (HITL) y SDD: Pau definió las especificaciones y restricciones, y revisó, modificó y comprendió cada iteración. Todas las fases están documentadas a partir de una plantilla base que se fue completando mediante preguntas al agente."
+    "methodology": "Flujo agéntico con Human in the Loop (HITL) y SDD: Pau definió las especificaciones y restricciones, y revisó, modificó y comprendió cada iteración. Todas las fases están documentadas a partir de una plantilla base que se fue completando mediante preguntas al agente.",
+    "developmentPeriod": "noviembre y diciembre de 2026"
   },
   {
     "id": "bons",
