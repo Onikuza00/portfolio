@@ -40,5 +40,23 @@
     "Symfony",
     "GSAP",
     "Tailwind"
+  ],
+  "languages": [
+    {
+      "language": "Catalán",
+      "level": "nativo"
+    },
+    {
+      "language": "Castellano",
+      "level": "nativo"
+    },
+    {
+      "language": "Inglés",
+      "level": "técnico: lo entiendo, lo escucho y lo leo; es el que peor llevo"
+    },
+    {
+      "language": "Italiano",
+      "level": "aprendiendo"
+    }
   ]
 }
