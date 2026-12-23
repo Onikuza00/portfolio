@@ -26,5 +26,11 @@
     "name": "LIA (Learning in Action)",
     "status": "idea para el próximo año",
     "description": "Ecosistema de agentes orientado a mi aprendizaje y mi evolución: conoce mi contexto, me acompaña y me guía con un sistema más práctico que teórico, basado en proyectos pequeños."
-  }
+  },
+  "education": [
+    {
+      "title": "Ciclo de grado superior en Desarrollo de Aplicaciones Web (DAW)",
+      "grade": "8,5"
+    }
+  ]
 }
