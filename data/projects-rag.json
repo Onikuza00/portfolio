@@ -105,6 +105,7 @@
     "date": "2026-11",
     "type": "cliente",
     "role": [
+      "web desarrollada desde cero",
       "despliegue",
       "GitHub Actions",
       "mejoras"
@@ -122,7 +123,10 @@
       "reCAPTCHA"
     ],
     "summary": "Web corporativa de una plataforma de gestión tributaria para administraciones locales.",
-    "description": "Web corporativa de ViCity, plataforma de gestión tributaria y recaudación para administraciones locales. Presenta la plataforma, publica un blog y recibe solicitudes de contacto."
+    "description": "Web corporativa de ViCity, plataforma de gestión tributaria y recaudación para administraciones locales. Presenta la plataforma, publica un blog y recibe solicitudes de contacto.",
+    "challenges": [
+      "Recrear las plantillas de los vídeos con plantillas de JavaScript, con ayuda de Claude, para integrar los distintos idiomas."
+    ]
   },
   {
     "id": "cms",
