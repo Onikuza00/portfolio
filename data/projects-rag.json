@@ -114,7 +114,8 @@
       "Symfony",
       "JWT",
       "SDD",
-      "GSAP"
+      "GSAP",
+      "MySQL"
     ],
     "summary": "Headless CMS custom para gestión dinámica de secciones y contenido.",
     "description": "Headless CMS desarrollado bajo la metodología SDD (Spec-Driven Development) con Symfony y Twig Components. Diseñado para que los clientes gestionen de forma autónoma las secciones y contenidos de sus webs sin tocar código. Cuenta con una API segura protegida mediante autenticación por tokens (JWT) para cada endpoint, interfaz adaptativa con Bootstrap y animaciones dinámicas.",
@@ -307,7 +308,8 @@
       "GSAP",
       "AI",
       "JWT",
-      "IMDb API"
+      "IMDb API",
+      "MySQL"
     ],
     "summary": "Red social de cine con recomendador de IA, dashboard y CMS.",
     "description": "Proyecto final de ciclo (DAW) calificado con un 9.5. Es una red social y plataforma interactiva sobre cine que integra un recomendador de películas basado en Inteligencia Artificial (Groq/Llama), un completo panel de administración (CMS) y visualización de datos. El frontend está desarrollado con Vue y animado con GSAP (usando carruseles Swiper y modales SweetAlert), mientras que el backend está construido con Symfony con múltiples capas de seguridad, CORS y autenticación JWT. El backend es una API REST en Symfony, con Groq como inteligencia artificial y conexión a la API de IMDb mediante API key."
