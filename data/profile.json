@@ -32,5 +32,13 @@
       "title": "Ciclo de grado superior en Desarrollo de Aplicaciones Web (DAW)",
       "grade": "8,5"
     }
+  ],
+  "mainStack": [
+    "JavaScript",
+    "CSS",
+    "PHP",
+    "Symfony",
+    "GSAP",
+    "Tailwind"
   ]
 }
