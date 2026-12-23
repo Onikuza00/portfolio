@@ -225,7 +225,8 @@
       "Odoo",
       "HTML",
       "CSS",
-      "QWEB"
+      "QWEB",
+      "PostgreSQL"
     ],
     "summary": "E-commerce B2B/B2C integrado con ERP Odoo.",
     "description": "Plataforma de comercio electrónico B2B y B2C totalmente integrada con el ERP Odoo. Permite la gestión centralizada de catálogos y tarifas personalizadas según el tipo de cliente, control de accesos con múltiples niveles de seguridad, plataformas de pago restringidas y sincronización de stock y facturación en tiempo real."
