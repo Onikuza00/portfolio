@@ -1,0 +1,10 @@
+{
+  "id": "profile",
+  "role": "Desarrollador full stack que trabaja con flujos agénticos",
+  "workingStyle": [
+    "Human in the loop: la IA ejecuta y la persona dirige, revisa y decide.",
+    "Entorno controlado del agente mediante AGENTS.md, hooks y herramientas definidas.",
+    "Construcción de los proyectos por capas, definiendo y puliendo cada una, como en Vora Events.",
+    "Memoria persistente con Engram y documentación de cada cambio con OpenSpec."
+  ]
+}
