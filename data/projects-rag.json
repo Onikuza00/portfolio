@@ -302,12 +302,13 @@
       "Lenis",
       "PHP",
       "PHPMailer",
-      "reCAPTCHA"
+      "reCAPTCHA",
+      "ScrollTrigger"
     ],
     "summary": "Landing page interactiva para tienda de caramelos.",
     "description": "Landing page interactiva para una tienda de caramelos del grupo Comercial Ros. Desarrollada con HTML, CSS y JavaScript, cuenta con múltiples animaciones en GSAP, efectos avanzados como clip-paths, soporte multi-idioma y enlace directo a la tienda en Odoo para la adquisición de productos.",
     "challenges": [
-      "Integrar animaciones complejas con GSAP."
+      "Integrar animaciones complejas con GSAP ScrollTrigger: efectos parallax, galerías horizontales que avanzan al hacer scroll y bloqueo del desplazamiento vertical con pin."
     ]
   },
   {
