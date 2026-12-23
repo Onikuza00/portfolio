@@ -25,7 +25,8 @@
     "description": "Vora Events es una plataforma SaaS donde las empresas publican sus eventos y los asistentes se apuntan, pagan y reservan su plaza. Está pensada para negocios como Aula Gastronómica, donde un taller culinario publica sus actividades y la gente se inscribe y paga. Los organizadores pagan a VoraData una suscripción mensual o anual. Los pagos se hacen con Stripe Connect. Desarrollada con Symfony y MariaDB, en catalán, castellano e inglés, con metodología SDD.",
     "methodology": "Flujo agéntico con Human in the Loop (HITL) y SDD: Pau definió las especificaciones y restricciones, y revisó, modificó y comprendió cada iteración. Todas las fases están documentadas a partir de una plantilla base que se fue completando mediante preguntas al agente.",
     "developmentPeriod": "noviembre y diciembre de 2026",
-    "businessModel": "Suscripción mensual o anual que pagan los organizadores."
+    "businessModel": "Suscripción mensual o anual que pagan los organizadores.",
+    "howItWorks": "El organizador conecta su cuenta de Stripe desde la aplicación y publica sus eventos con sus precios. Los asistentes se apuntan y pagan con tarjeta a través de Stripe, y el dinero llega al organizador. Aparte, VoraData le cobra su suscripción."
   },
   {
     "id": "bons",
