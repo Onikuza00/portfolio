@@ -105,10 +105,10 @@
     "date": "2026-11",
     "type": "cliente",
     "role": [
-      "web desarrollada desde cero",
       "despliegue",
       "GitHub Actions",
-      "mejoras"
+      "mejoras",
+      "plantillas de vídeo en JavaScript"
     ],
     "design": "hecho por la diseñadora",
     "usesVoraCms": null,
