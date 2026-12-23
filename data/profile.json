@@ -1,5 +1,6 @@
 {
   "id": "profile",
+  "summary": "Soy desarrollador full stack y técnico superior en Desarrollo de Aplicaciones Web, con experiencia práctica en JavaScript, PHP/Symfony, WordPress y Odoo, especializado en desarrollo asistido por agentes de IA: flujos de trabajo, memoria persistente y servidores MCP. Reorienté mi carrera hacia el software, aprendí GSAP desde cero y me gusta comprender a fondo cada problema antes de resolverlo.",
   "role": "Desarrollador full stack que trabaja con flujos agénticos",
   "workingStyle": [
     "Human in the loop: la IA ejecuta y la persona dirige, revisa y decide.",
