@@ -105,12 +105,13 @@
     "date": "2026-11",
     "type": "cliente",
     "role": [
-      "despliegue",
-      "GitHub Actions",
-      "mejoras",
-      "plantillas de vídeo en JavaScript"
+      "desarrollo a partir de una plantilla HTML base",
+      "blog con PHP y SQLite",
+      "preparación multiidioma",
+      "plantillas de vídeo en JavaScript",
+      "despliegue con GitHub Actions"
     ],
-    "design": "hecho por la diseñadora",
+    "design": "entregado como identidad visual, diseño web y una plantilla HTML base",
     "usesVoraCms": null,
     "tags": [
       "HTML",
