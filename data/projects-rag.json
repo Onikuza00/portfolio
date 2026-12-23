@@ -173,7 +173,10 @@
       "reCAPTCHA"
     ],
     "summary": "Web institucional interactiva para escuela de cocina con catálogo de cursos.",
-    "description": "Landing page interactiva e inmersiva conectada a un Headless CMS para la gestión e inscripción a cursos y talleres culinarios. Ofrece una navegación fluida con animaciones avanzadas en GSAP y efectos modernos de CSS."
+    "description": "Landing page interactiva e inmersiva conectada a un Headless CMS para la gestión e inscripción a cursos y talleres culinarios. Ofrece una navegación fluida con animaciones avanzadas en GSAP y efectos modernos de CSS.",
+    "challenges": [
+      "La integración de la web con Vora CMS."
+    ]
   },
   {
     "id": "victoriaTaylor",
