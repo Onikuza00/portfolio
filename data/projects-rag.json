@@ -185,7 +185,9 @@
       "CSS",
       "JS",
       "GSAP",
-      "SDD"
+      "SDD",
+      "PHP",
+      "Swiper"
     ],
     "summary": "Landing page para taller de artistas con integración dinámica de contenidos.",
     "description": "Landing page elegante diseñada para un taller de artistas, conectada directamente al Headless CMS a través de API REST. Permite la gestión dinámica del portfolio y contenidos del taller, con animaciones sutiles utilizando GSAP y un formulario de contacto funcional."
@@ -206,7 +208,10 @@
       "CSS",
       "JS",
       "GSAP",
-      "SDD"
+      "SDD",
+      "PHP",
+      "Lenis",
+      "reCAPTCHA"
     ],
     "summary": "Landing page interactiva para alquiler vacacional en les Preses, Girona.",
     "description": "Landing page para promocionar una propiedad de alquiler turístico en les Preses, Girona. Cuenta con galerías inmersivas animadas con GSAP y un formulario interactivo de contacto y reservas."
@@ -226,7 +231,10 @@
       "HTML",
       "CSS",
       "JS",
-      "GSAP"
+      "GSAP",
+      "PHP",
+      "Lenis",
+      "reCAPTCHA"
     ],
     "summary": "Web corporativa e interactiva para el estudio creativo Vora Studio.",
     "description": "Sitio web oficial del estudio creativo Vora Studio, diseñado con un enfoque altamente visual e interactivo. Desarrollado íntegramente con HTML, CSS y JavaScript, destaca por el uso intensivo de GSAP para implementar animaciones complejas, scroll horizontal, efectos parallax, recortes geométricos mediante clip-paths y diversos trucos visuales avanzados. Vora Studio se dedica sobre todo al diseño gráfico y al marketing; VoraData es su rama de programación, donde trabaja Pau."
