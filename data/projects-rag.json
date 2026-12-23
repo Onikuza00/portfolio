@@ -377,7 +377,10 @@
       "CSS"
     ],
     "summary": "Landing page para agencia inmobiliaria desarrollada en WordPress.",
-    "description": "Landing page profesional para una agencia inmobiliaria, desarrollada con WordPress y Elementor como uno de mis primeros proyectos durante mi período de prácticas. Sigue una línea de diseño establecida por el equipo, con ajustes de CSS personalizado para adaptar la maquetación a los requerimientos visuales del proyecto."
+    "description": "Landing page profesional para una agencia inmobiliaria, desarrollada con WordPress y Elementor como uno de mis primeros proyectos durante mi período de prácticas. Sigue una línea de diseño establecida por el equipo, con ajustes de CSS personalizado para adaptar la maquetación a los requerimientos visuales del proyecto.",
+    "challenges": [
+      "Primer contacto con WordPress: implementar el diseño con transiciones sencillas. Similar a Guardavan, pero más simple."
+    ]
   },
   {
     "id": "7vision",
