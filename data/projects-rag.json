@@ -434,12 +434,16 @@
       "CSS",
       "JS",
       "Swiper",
-      "SweetAlert2"
+      "SweetAlert2",
+      "PHP",
+      "Login y roles"
     ],
     "summary": "Landing page interactiva para tienda de frutas y verduras con sistema de login.",
     "description": "Proyecto académico de primer año. Consiste en una landing page para una tienda local de frutas y verduras inspirada en Casa Nostra. Desarrollada con HTML, CSS y JavaScript vanilla, incluye un simulador de autenticación de usuario (login) y validación de formularios gestionado íntegramente desde el lado del cliente con JavaScript.",
     "challenges": [
-      "Fue mi primer proyecto, en el primer año de DAW."
+      "Primer proyecto, en el primer año del ciclo de grado superior de Desarrollo de Aplicaciones Web (DAW), con el diseño hecho desde cero.",
+      "Empezó con HTML y CSS, donde destacaron las transiciones de cortina hechas solo con CSS.",
+      "Después se añadieron animaciones y dinamismo con JavaScript, y un sistema de login y roles con PHP."
     ]
   }
 ]
