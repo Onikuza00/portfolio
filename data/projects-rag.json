@@ -10,14 +10,16 @@
       "especificaciones y restricciones",
       "revisión y corrección en cada iteración"
     ],
-    "design": null,
+    "design": "diseño recibido ya hecho y adaptado en parte por Pau",
     "usesVoraCms": null,
     "featured": true,
     "tags": [
       "Symfony",
       "MariaDB",
       "Stripe Connect",
-      "Tailwind CSS"
+      "Tailwind CSS",
+      "GSAP",
+      "Lenis"
     ],
     "summary": "SaaS de gestión de eventos con venta de inscripciones.",
     "description": "SaaS de gestión de eventos en el que los organizadores venden inscripciones con Stripe Connect. Desarrollado con Symfony y MariaDB, en catalán, castellano e inglés, con metodología SDD.",
@@ -106,7 +108,8 @@
       "Bootstrap",
       "Symfony",
       "JWT",
-      "SDD"
+      "SDD",
+      "GSAP"
     ],
     "summary": "Headless CMS custom para gestión dinámica de secciones y contenido.",
     "description": "Headless CMS desarrollado bajo la metodología SDD (Spec-Driven Development) con Symfony y Twig Components. Diseñado para que los clientes gestionen de forma autónoma las secciones y contenidos de sus webs sin tocar código. Cuenta con una API segura protegida mediante autenticación por tokens (JWT) para cada endpoint, interfaz adaptativa con Bootstrap y animaciones dinámicas.",
@@ -236,7 +239,8 @@
       "HTML",
       "CSS",
       "JS",
-      "GSAP"
+      "GSAP",
+      "Lenis"
     ],
     "summary": "Landing page interactiva para tienda de caramelos.",
     "description": "Landing page interactiva para una tienda de caramelos del grupo Comercial Ros. Desarrollada con HTML, CSS y JavaScript, cuenta con múltiples animaciones en GSAP, efectos avanzados como clip-paths, soporte multi-idioma y enlace directo a la tienda en Odoo para la adquisición de productos."
