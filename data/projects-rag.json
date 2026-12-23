@@ -210,12 +210,34 @@
       "Tailwind",
       "GSAP",
       "Docker",
-      "Aprendizaje"
+      "Aprendizaje",
+      "React",
+      "Python"
     ],
     "summary": "Cuaderno de aprendizaje que se escribe mientras se aprende: teoría, ejercicios y registro de errores.",
-    "description": "Proyecto personal que construyo en mis ratos libres para profundizar y consolidar mis conocimientos, en el camino de junior a desarrollador full stack. Reúne teoría, ejercicios y un registro diario de errores, publicado como documentación web.",
+    "description": "Proyecto personal que construyo en mis ratos libres: una biblioteca de teoría, ejercicios y repaso que se escribe mientras estudio, publicada con MkDocs Material. Un agente de IA repasa conmigo los fallos más recurrentes para consolidar conceptos. Con CodeLearn he aprendido Tailwind y Symfony, y ahora estoy empezando React.",
     "developmentPeriod": "En marcha desde junio de 2026, según el historial del repositorio.",
-    "repository": "https://github.com/Onikuza00/codeLearn"
+    "repository": "https://github.com/Onikuza00/codeLearn",
+    "contentAreas": [
+      "Web (HTTP, CORS, seguridad)",
+      "CSS",
+      "Tailwind",
+      "JavaScript",
+      "PHP y backend",
+      "Symfony",
+      "DevOps (Docker, Linux)",
+      "IA",
+      "React",
+      "Python",
+      "GSAP"
+    ],
+    "size": "Más de 500 páginas de documentación en el repositorio.",
+    "howItWorks": [
+      "Cada página nace de una sesión real de estudio: teoría, ejercicio y registro de lo que salió mal y por qué.",
+      "Los fallos se guardan y se repasan según cuánto se repiten.",
+      "La IA sirve para explicar, corregir y documentar, nunca para resolver los ejercicios."
+    ],
+    "methodology": "Conceptos antes que código, base sólida y vanilla por defecto. El agente trabaja con reglas fijas, hooks de sesión, memoria persistente y cambios documentados con OpenSpec."
   },
   {
     "id": "victoriaTaylor",
