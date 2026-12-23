@@ -148,7 +148,7 @@
       "catálogo de productos"
     ],
     "challenges": [
-      "La conexión de servidor a servidor entre las webs y el CMS, autenticada con JSON Web Token."
+      "La conexión de servidor a servidor con JSON Web Token: las webs piden y usan el token desde PHP, de modo que no viaja por el JavaScript del navegador."
     ]
   },
   {
