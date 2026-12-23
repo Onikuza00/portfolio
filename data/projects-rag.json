@@ -216,7 +216,7 @@
       "adaptación de una plantilla",
       "ahora la modifica otra persona"
     ],
-    "design": null,
+    "design": "plantilla de Odoo modificada y adaptada",
     "usesVoraCms": true,
     "tags": [
       "Odoo",
@@ -255,9 +255,9 @@
     "date": "2026-01",
     "type": "cliente",
     "role": [
-      "desarrollo con WordPress"
+      "desarrollo con WordPress desde cero"
     ],
-    "design": null,
+    "design": "hecho por la diseñadora",
     "usesVoraCms": null,
     "tags": [
       "WordPress",
@@ -274,9 +274,9 @@
     "date": "2025-12",
     "type": "prácticas",
     "role": [
-      "desarrollo con WordPress"
+      "desarrollo con WordPress desde cero"
     ],
-    "design": null,
+    "design": "hecho por la diseñadora",
     "usesVoraCms": null,
     "tags": [
       "WordPress",
